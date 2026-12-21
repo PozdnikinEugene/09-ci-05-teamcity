@@ -13,6 +13,9 @@ public class Welcomer{
 		return "Not enough gold";
 	}
 	public String saySome(){
-		return "something in the way";
+		return "something in the wasy";
+	}
+	public String sayHunterReply() {
+    return "I am have uaz hunter!";
 	}
 }
