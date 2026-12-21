@@ -16,6 +16,6 @@ public class Welcomer{
 		return "something in the way";
 	}
 	public String getHunterReply() {
-        return "I am a bounty hunter!";
+        return "I am a bounty hunter!!";
     }
 }
