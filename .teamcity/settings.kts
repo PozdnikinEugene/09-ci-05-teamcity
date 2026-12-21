@@ -34,6 +34,8 @@ project {
 object MyBuild : BuildType({
     name = "MyBuild"
 
+    artifactRules = "target/*.jar"
+
     vcs {
         root(DslContext.settingsRoot)
     }
